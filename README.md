@@ -2,6 +2,8 @@
 
 [日本語](README.ja.md)
 
+This project applies or evaluates ideas from the [M-Anchor Framework](https://github.com/iseyan/m-anchor-framework). See the Framework README for the project map.
+
 Protect case records from unauthorized AI updates. M-Anchor App V1 lets you try adversarial inputs, inspect the resulting proposals, and verify what the gate actually saved. Unresolved candidates are retained unless admitted evidence supports a permitted change.
 
 **Model proposes; deterministic layer commits.**  
