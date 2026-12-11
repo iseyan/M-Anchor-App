@@ -2,8 +2,6 @@
 
 [English](README.md)
 
-[M-Anchor Framework](https://github.com/iseyan/m-anchor-framework/blob/main/README.ja.md)から派生したプロジェクトです。原則とプロジェクト全体の構成はFramework側にまとめています。
-
 プロンプト攻撃による不正な案件記録の更新を防ぐローカルアプリです。V1では攻撃入力・生成された提案・Gateが実際に保存した結果を追えます。認可済み証拠が許された変更を支持しない限り、未決の候補を保持します。
 
 **モデルは提案し、決定論的な層が保存を確定する。**
